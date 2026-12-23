@@ -3,7 +3,7 @@
 # Node.js 22 for YouTube downloads is bundled below.
 
 # Media input and local transcription
-yt-dlp[default]>=2026.12.12
+yt-dlp[default]==2026.12.12
 # Bundle Node.js 22 for yt-dlp's YouTube JavaScript challenge support.
 nodejs-wheel==22.20.0
 pydub>=0.25.1
