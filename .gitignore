@@ -1,0 +1,67 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# UV
+.uv/
+
+# Distribution and build files
+build/
+dist/
+*.egg-info/
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# Audio and video files
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.m4a
+*.ogg
+
+# Downloaded files
+downloads/
+temp/
+temp_audio/
+processed_audio/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Test artifacts
+.coverage
+.pytest_cache/
+# Vector database
+vector_db/
+chroma_db/
+.vectordb/
