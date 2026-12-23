@@ -259,3 +259,9 @@ index is stored under `vector_db/`.
 - **Chroma HTTP-only client error:** This app requires the full `chromadb`
   package for local persistence. Do not install `chromadb-client` alongside
   it in the same environment.
+
+##Note
+
+  -**Currently this takes only an uploaded file and performs all the functions and gives the users their desired results along with a QNA option. YT-DLP is not working because youtube does not allow cloud streamlit to access their information.**
+  **THANK YOU**
+  
